@@ -1,0 +1,8 @@
+---
+title: Idetik
+description: Interactive viewers for large bioimaging datasets.
+---
+
+Idetik helps developers build interactive viewers for large bioimaging datasets in the browser. One challenge is deciding which parts of an image to load and draw as someone pans, zooms, or moves through a volume.
+
+[Source and examples](https://github.com/Biohub/idetik) · [Issues](https://github.com/Biohub/idetik/issues)

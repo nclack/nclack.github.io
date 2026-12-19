@@ -1,0 +1,59 @@
+project:
+  type: website
+  post-render: python3 tools/check.py
+  render:
+    - index.qmd
+    - about.qmd
+    - projects/**/*.qmd
+    - projects/index.qmd
+    - writing/**/*.qmd
+    - writing/index.qmd
+  resources:
+    - assets/
+
+website:
+  title: Nathan Clack
+  site-url: https://nclack.github.io
+  description: Writing and software for scientific imaging by Nathan Clack.
+  favicon: assets/mark.svg
+  search: false
+  open-graph: true
+  twitter-card: true
+  image: assets/cover.png
+  navbar:
+    background: light
+    foreground: "#182536"
+    logo-alt: Nathan Clack home
+    logo: assets/mark.svg
+    right:
+      - text: Writing
+        href: writing/index.qmd
+      - text: Projects
+        href: projects/index.qmd
+      - about.qmd
+      - text: RSS
+        href: /writing/index.xml
+  page-footer:
+    left: "Nathan Clack"
+    right:
+      - text: GitHub
+        href: https://github.com/nclack
+      - text: Bluesky
+        href: https://bsky.app/profile/nclack.bsky.social
+      - text: RSS
+        href: /writing/index.xml
+
+format:
+  html:
+    theme: default
+    css: theme/site.css
+    toc: false
+    anchor-sections: false
+    lang: en
+    link-external-icon: false
+    grid:
+      body-width: 760px
+      sidebar-width: 160px
+      margin-width: 160px
+execute:
+  enabled: false

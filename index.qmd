@@ -1,0 +1,51 @@
+---
+pagetitle: Nathan Clack
+image: assets/cover.png
+description: I build software to capture, store, and explore microscopy data.
+page-layout: full
+listing:
+  id: latest
+  contents:
+    - writing/external.yml
+    - writing/notes/*/index.qmd
+    - writing/articles/*/index.qmd
+    - writing/announcements/*/index.qmd
+  sort: date desc
+  max-items: 4
+  type: custom
+  template: theme/entries.ejs
+  date-format: MMM YYYY
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.sheet}
+::: {.intro}
+::: {.intro-text}
+```{=html}
+<header class="quarto-title-block"><h1>Software for <span class="accent">scientific imaging.</span></h1></header>
+```
+
+I’m Nathan Clack. I build tools to capture, store, and explore microscopy data.
+:::
+
+![](assets/stack.svg){.stack alt="A stack of gridded image planes with one region highlighted." fig-alt="Stacked image planes"}
+:::
+
+::: {.section-head}
+## Writing
+
+[All writing →](writing/index.qmd)
+:::
+
+::: {#latest}
+:::
+
+::: {.section-head}
+## Projects
+
+[All projects →](projects/index.qmd)
+:::
+
+{{< include projects/_list.qmd >}}
+:::

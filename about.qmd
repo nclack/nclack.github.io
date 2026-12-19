@@ -1,0 +1,11 @@
+---
+title: About
+---
+
+I’m Nathan Clack. I work on scientific imaging software, from getting data off a microscope to making it possible to explore the results.
+
+I’m interested in how decisions at one end of that process affect the other. How should we store a stream of images today so someone can efficiently read a small region of a volume later?
+
+Here I share [writing](writing/index.qmd) and [open-source projects](projects/index.qmd). You can find me on [GitHub](https://github.com/nclack), [Bluesky](https://bsky.app/profile/nclack.bsky.social), and [LinkedIn](https://www.linkedin.com/in/nathan-clack/).
+
+[Publications on Google Scholar](https://scholar.google.com/citations?user=rmlFlKMAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-6236-9282)

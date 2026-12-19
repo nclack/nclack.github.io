@@ -1,0 +1,6 @@
+- title: Writing readable Zarrs
+  date: "2026-09-28"
+  path: https://nclack.github.io/writing-readable-zarrs/
+  description: How do you choose chunks and shards for a microscopy dataset that needs to support both random crops and full scans?
+  kind: Article · public draft
+  categories: [Zarr, Microscopy]

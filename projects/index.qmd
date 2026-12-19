@@ -1,0 +1,14 @@
+---
+pagetitle: Projects
+page-layout: full
+---
+
+::: {.sheet .archive}
+```{=html}
+<header class="quarto-title-block"><h1>Projects</h1></header>
+```
+
+Selected open-source projects I work on.
+
+{{< include _list.qmd >}}
+:::

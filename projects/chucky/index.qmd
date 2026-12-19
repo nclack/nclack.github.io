@@ -1,0 +1,12 @@
+---
+title: Chucky
+description: GPU compression and tiling for multidimensional arrays.
+---
+
+Chucky is a CUDA library for transforming a stream of array data into compressed Zarr v3 shards. It divides incoming data into chunks, rearranges the values, compresses the chunks on the GPU, and packs them together for storage.
+
+[Source and benchmarks](https://github.com/acquire-project/chucky) · [Issues](https://github.com/acquire-project/chucky/issues)
+
+## Related writing
+
+[Writing readable Zarrs](https://nclack.github.io/writing-readable-zarrs/) explores how chunk shapes affect both writing and reading.

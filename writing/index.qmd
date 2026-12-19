@@ -1,0 +1,32 @@
+---
+pagetitle: Writing
+description: Notes, articles, and release announcements on scientific software and imaging.
+page-layout: full
+listing:
+  id: archive
+  contents:
+    - external.yml
+    - notes/*/index.qmd
+    - articles/*/index.qmd
+    - announcements/*/index.qmd
+  type: custom
+  template: ../theme/entries.ejs
+  sort: date desc
+  date-format: MMM YYYY
+  sort-ui: false
+  filter-ui: false
+  feed:
+    type: partial
+    title: Nathan Clack — Writing
+---
+
+::: {.sheet .archive}
+```{=html}
+<header class="quarto-title-block"><h1>Writing</h1></header>
+```
+
+[Subscribe via RSS](index.xml)
+
+::: {#archive}
+:::
+:::

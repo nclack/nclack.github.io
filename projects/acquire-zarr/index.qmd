@@ -1,0 +1,12 @@
+---
+title: acquire-zarr
+description: Streaming microscopy data to Zarr from Python or C.
+---
+
+acquire-zarr writes incoming image data to Zarr v3 on a filesystem or in S3. The Python and C interfaces let an acquisition program append data as the camera produces it.
+
+[Documentation](https://acquire-project.github.io/acquire-docs/stable/) · [Source](https://github.com/acquire-project/acquire-zarr) · [Releases](https://github.com/acquire-project/acquire-zarr/releases) · [Issues](https://github.com/acquire-project/acquire-zarr/issues)
+
+## Related writing
+
+[Writing readable Zarrs](https://nclack.github.io/writing-readable-zarrs/) looks at choosing a layout that works for acquisition and analysis.

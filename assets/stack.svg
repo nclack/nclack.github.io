@@ -1,0 +1,38 @@
+<svg viewBox="0 0 416 338" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M0 20V0H20" stroke="#2e56ba" stroke-width="1" fill="none"/>
+  </pattern>
+  <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+    <circle r="1.35" cx="2" cy="2" fill="#1d48a7"/>
+  </pattern>
+  <g id="slice" transform="matrix(1 .48 -1 .48 208 12)">
+    <rect width="180" height="180" fill="#eff4fc" fill-opacity=".76"/>
+    <g fill="#8bafe5" stroke="#3058bd" stroke-width=".9">
+      <path d="M25 66C8 53 25 12 45 21S56 53 72 54 99 72 73 84 47 75 25 66Z"/>
+      <path d="M29 100C42 83 69 97 77 121S104 146 68 156 8 128 29 100Z"/>
+      <path d="M91 27C126 5 154 34 137 58S91 79 88 60 75 39 91 27Z"/>
+      <path d="M99 111C93 92 123 82 137 83S171 107 160 126 161 154 137 157 119 125 99 111Z"/>
+    </g>
+    <g fill="url(#dots)">
+      <ellipse cx="54" cy="127" rx="23" ry="18"/>
+      <ellipse cx="109" cy="42" rx="19" ry="17"/>
+      <ellipse cx="40" cy="49" rx="13" ry="17"/>
+      <ellipse cx="132" cy="108" rx="21" ry="15"/>
+    </g>
+    <rect width="180" height="180" fill="url(#grid)" stroke="#244da8" stroke-width="1.5"/>
+  </g>
+</defs>
+<g stroke="#345bb5" fill="none" stroke-dasharray="3 4">
+  <path d="M28 98v136M388 98v136M208 12v136M208 185v136"/>
+</g>
+<use xlink:href="#slice" y="136" opacity=".55"/>
+<use xlink:href="#slice" y="102" opacity=".65"/>
+<use xlink:href="#slice" y="68" opacity=".8"/>
+<use xlink:href="#slice" y="34" opacity=".9"/>
+<use xlink:href="#slice"/>
+<g fill="#fc693e" stroke="#ce4016" stroke-width="2">
+  <path d="M228 98.4l40 19.2-40 19.2-40-19.2Z" fill-opacity=".42"/>
+  <path d="M188 117.6v68l40 19.2 40-19.2v-68m-40 19.2v68" fill-opacity=".15" stroke-dasharray="4 4"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<% for (const item of items) { %>
+<article class="entry">
+  <div class="stamp"><span><%= item.kind %></span> <%= item.date %></div>
+  <div>
+<h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+<p><%= item.description %></p>
+  </div>
+</article>
+<% } %>

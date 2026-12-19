@@ -1,0 +1,19 @@
+::: {.project-list}
+::: {.project}
+### [Idetik](/projects/idetik/index.qmd)
+
+Explore large bioimaging datasets in a web browser.
+:::
+
+::: {.project}
+### [acquire-zarr](/projects/acquire-zarr/index.qmd)
+
+Stream images directly into Zarr during acquisition.
+:::
+
+::: {.project}
+### [Chucky](/projects/chucky/index.qmd)
+
+Tile and compress multidimensional arrays on the GPU.
+:::
+:::
